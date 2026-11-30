@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Grants Account Managers access to Account Planning functionality while restricting their ability to edit Target Values.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Account Plan - AM Access</label>
+    <mutingPermissionSets>Account_Plan_AM_Access_Muted</mutingPermissionSets>
+    <permissionSets>force__ManageAccountPlans</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>
