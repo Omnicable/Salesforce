@@ -107,11 +107,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>AccountPlan.Rvp_Approver__c</field>
-        <readable>false</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>AccountPlan.StartDate</field>
         <readable>false</readable>
     </fieldPermissions>
